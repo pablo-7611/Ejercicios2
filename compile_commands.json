@@ -1,0 +1,17 @@
+[{
+  "file": "C:\\Ejemplos-Sesion2\\Ejemplo03\\main.cpp",
+  "directory": "C:\\Ejemplos-Sesion2\\Ejemplo03",
+  "command": "clang++ -c C:\\Ejemplos-Sesion2\\Ejemplo03\\main.cpp -o C:\\Ejemplos-Sesion2\\Ejemplo03\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Ejemplos-Sesion2\\Ejemplo12\\main.cpp",
+  "directory": "C:\\Ejemplos-Sesion2\\Ejemplo12",
+  "command": "clang++ -c C:\\Ejemplos-Sesion2\\Ejemplo12\\main.cpp -o C:\\Ejemplos-Sesion2\\Ejemplo12\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Ejemplos-Sesion2\\Ejemplo02\\main.cpp",
+  "directory": "C:\\Ejemplos-Sesion2\\Ejemplo02",
+  "command": "clang++ -c C:\\Ejemplos-Sesion2\\Ejemplo02\\main.cpp -o C:\\Ejemplos-Sesion2\\Ejemplo02\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Ejemplos-Sesion2\\Ejemplo01\\main.cpp",
+  "directory": "C:\\Ejemplos-Sesion2\\Ejemplo01",
+  "command": "clang++ -c C:\\Ejemplos-Sesion2\\Ejemplo01\\main.cpp -o C:\\Ejemplos-Sesion2\\Ejemplo01\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }]
